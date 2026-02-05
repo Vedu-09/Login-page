@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="./loginPage.css">
+</head>
+<body>
+    <div>
+        <section class="s1" align="center">Login Form</section>
+        <section class="s2"> 
+            <label for="un">Username</label> 
+            <input type="text" id="un" class="input" name="Username" pattern="[A-Za-z]" required> <br> <br>
+            <label for="ps">Password</label>
+            <input type="password" id="ps" name="Password" class="input" pattern="[A-Z]{1}[a-z]{2,}[\W+]{1}[0-9]{1,}" required>
+        </section>
+        <section class="s3">Login</section> <br>
+        <section class="s4">Don't have an account? <a href="">Sign up</a></section>
+    </div>
+</body>
+</html>
